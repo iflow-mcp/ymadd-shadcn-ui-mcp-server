@@ -1,11 +1,11 @@
 {
-  "name": "shadcn-ui-mcp-server",
+  "name": "@iflow-mcp/ymadd-shadcn-ui-mcp-server",
   "version": "0.1.2",
   "description": "MCP server for shadcn/ui component references",
   "type": "module",
   "license": "MIT",
   "bin": {
-    "shadcn-ui-server": "build/index.js"
+    "iflow-mcp-ymadd-shadcn-ui-mcp-server": "build/index.js"
   },
   "files": [
     "build"
